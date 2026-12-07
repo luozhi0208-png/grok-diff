@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grok-diff"
+version = "0.1.0"
+description = "Lightweight git diff and PR code reviewer powered by xAI Grok Responses API"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Tim", email = "2096479125@qq.com" }]
+keywords = ["xai", "grok", "code-review", "git-diff", "cli"]
+dependencies = ["requests>=2.28"]
+
+[project.scripts]
+grok-diff = "grok_diff.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["grok_diff*"]
